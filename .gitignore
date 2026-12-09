@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data proyek (diunduh otomatis via gdown di Colab)
+data/raw/
+data/interim/
+data/processed/
+*.gpkg
+*.geojson
+*.xlsx
+output/peta/*.html
